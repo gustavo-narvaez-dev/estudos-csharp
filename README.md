@@ -1,1 +1,1 @@
-# estudos-csharp
+# Repositório criado para registrar minha prática de lógica de programação com C sharp. Seja bem vindo!
